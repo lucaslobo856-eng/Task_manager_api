@@ -1,0 +1,18 @@
+[project]
+name = "books"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "lucaslobo586-eng",email = "lucaslobo856@gmail.com"}
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard] (>=0.137.1,<0.138.0)",
+    "sqlalchemy (>=2.0.51,<3.0.0)",
+    "aiosqlite (>=0.22.1,<0.23.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
