@@ -145,7 +145,7 @@ def put_tarefa(
 
     return {"message": "Tarefa atualizada com sucesso!"}
 
-# 4. DELETAR TAREFA
+# DELETAR TAREFA
 @app.delete("/deleta/{id_tarefa}")
 def delete_tarefa(
     id_tarefa: int, 
